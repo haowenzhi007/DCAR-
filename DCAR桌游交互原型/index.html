@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DCAR 桌游 - Interactive UI Replica</title>
+    <link rel="preconnect" href="https://cdn.hugeicons.com" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.hugeicons.com/font/hgi-stroke-rounded.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="showcase" aria-label="DCAR 桌游交互界面还原">
+      <header class="showcase-head">
+        <p class="eyebrow">Interactive component study</p>
+        <h1>DCAR 桌游</h1>
+        <p class="description">高精度三屏原型 · 悬停、点击与禁用态均可体验</p>
+      </header>
+      <section class="phones" id="phones" aria-label="应用页面预览"></section>
+      <aside class="state-demo" aria-label="组件状态预览">
+        <strong>组件状态</strong>
+        <button class="state-chip selected" type="button" data-state="default">默认</button>
+        <button class="state-chip" type="button" data-state="hover">鼠标移入</button>
+        <button class="state-chip" type="button" data-state="pressed">点击</button>
+        <button class="state-chip" type="button" data-state="disabled">禁用</button>
+      </aside>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js"></script>
+  </body>
+</html>
